@@ -22,7 +22,7 @@ Every talk lives in its own folder under `talks/`, named `YYYY-MM-DD-topic-slug`
 
 | Date | Topic | Speaker | Slides | Demo |
 | ---- | ----- | ------- | ------ | ---- |
-| _TBD_ | _First talk coming soon_ | | | |
+| 2026-12-04 | [Do We Still Need SBOMs in the Age of AI?](talks/2026-12-04-sbom-in-the-age-of-ai/) | Shreeya S Kumari | [slides.pptx](talks/2026-12-04-sbom-in-the-age-of-ai/slides.pptx) | – |
 
 ## Contributing
 
